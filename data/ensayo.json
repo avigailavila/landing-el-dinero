@@ -1,0 +1,927 @@
+{
+  "meta": {
+    "title": "EL DINERO: UNA ABSTRACCIÓN CON CONSECUENCIAS MATERIALES",
+    "shortTitle": "El dinero",
+    "subtitle": "Anatomía del poder monetario: de la representación del valor al control del trabajo, los recursos y la sociedad",
+    "description": "Ensayo de economía política de Avigail Avila: el dinero como institución social, la creación bancaria de crédito, la inflación, el poder financiero y la réplica venezolana de las divisas preferenciales.",
+    "author": "Avigail Avila",
+    "date": "Barcelona, 26 de diciembre de 2026",
+    "dateISO": "2026-12-26",
+    "lang": "es",
+    "words": 5017,
+    "readingMinutes": 24,
+    "shareText": "El dinero no es riqueza: es un derecho socialmente reconocido sobre la riqueza."
+  },
+  "nav": [
+    {
+      "label": "Advertencia",
+      "href": "#advertencia"
+    },
+    {
+      "label": "Índice",
+      "href": "#indice"
+    },
+    {
+      "label": "Tesis",
+      "href": "#tesis-jiang"
+    },
+    {
+      "label": "Venezuela",
+      "href": "#replica-venezolana"
+    },
+    {
+      "label": "Fuentes",
+      "href": "#referencias"
+    }
+  ],
+  "hero": {
+    "eyebrow": "Papel de trabajo · Economía política",
+    "serial": "Serie A · N.º 013",
+    "place": "Barcelona · 26.12.2026",
+    "titleParts": [
+      "El dinero:",
+      "Una abstracción",
+      "con consecuencias",
+      "materiales"
+    ],
+    "subtitle": "Anatomía del poder monetario: de la representación del valor al control del trabajo, los recursos y la sociedad",
+    "byline": "Por Avigail Avila",
+    "ctaPrimary": {
+      "label": "Comenzar lectura",
+      "href": "#advertencia"
+    },
+    "ctaSecondary": {
+      "label": "Explorar el índice",
+      "href": "#indice"
+    },
+    "stats": [
+      {
+        "value": "3,5×",
+        "label": "creció la industria manufacturera entre 1950 y 1959",
+        "note": "Araujo, 1968"
+      },
+      {
+        "value": "17,85%",
+        "label": "pesaban industria y agricultura en 1959 frente al 29,30% de comercio y servicios",
+        "note": "Producto Territorial Bruto"
+      },
+      {
+        "value": "$100.000",
+        "label": "un préstamo bancario crea un depósito nuevo; no proviene del ahorro ajeno",
+        "note": "Creación monetaria"
+      },
+      {
+        "value": "13",
+        "label": "capítulos para desmontar la anatomía del poder monetario",
+        "note": "Edición completa"
+      }
+    ]
+  },
+  "ticker": [
+    "3,5× · la industria manufacturera entre 1950 y 1959",
+    "17,85% · industria y agricultura en 1959",
+    "29,30% · comercio y servicios en 1959",
+    "16% · variación interanual media de la industria (1950–1959)",
+    "259.374 $ · una deuda de 100.000 $ al 10% en diez años",
+    "100.000 $ · un préstamo crea un depósito nuevo",
+    "20 mil millones $ · denuncia Giordani–Betancourt (2012)",
+    "259 mil millones $ · fuga denunciada (1998–2013)",
+    "100 mil barriles diarios · extracción denunciada (2014)",
+    "10 toneladas · sardinas que no alimentan a quien no tiene dinero"
+  ],
+  "toc": {
+    "eyebrow": "Índice",
+    "title": "Mapa del ensayo",
+    "text": "Trece capítulos, una nota de procedencia y las fuentes. Cada sección puede leerse en orden o consultarse por separado.",
+    "meta": "16 piezas · lectura completa de 24 minutos"
+  },
+  "sections": [
+    {
+      "id": "advertencia",
+      "number": "00",
+      "nav": "Advertencia inicial",
+      "kicker": "Punto de partida",
+      "title": "Advertencia inicial",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El dinero no alimenta a nadie. Un billete no siembra yuca, no extrae un barril de crudo, no levanta una pared. Un número en una pantalla no enciende un motor ni cura a un enfermo.",
+          "lead": true,
+          "dropcap": true
+        },
+        {
+          "type": "paragraph",
+          "text": "Y sin embargo, esos papeles y esos números deciden quién come, quién trabaja, quién duerme bajo techo, quién recibe atención médica, quién estudia y quién queda fuera del acceso a los recursos indispensables para vivir."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esa es la paradoja que analizamos en este papel de trabajo. Una abstracción creada por la sociedad terminó condicionando materialmente la existencia de quienes la crearon. Y detrás de ese hecho no hay misterio: hay construcción social, hay instituciones, hay relaciones de poder."
+        },
+        {
+          "type": "kickerline",
+          "text": "Determinemos esas dimensiones."
+        }
+      ]
+    },
+    {
+      "id": "dinero-no-es-riqueza",
+      "number": "01",
+      "nav": "Dinero y riqueza",
+      "kicker": "Fundamento",
+      "title": "El dinero no es riqueza: es un derecho socialmente reconocido sobre la riqueza",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Riqueza y dinero no son equivalentes. La riqueza material está constituida por recursos y capacidades que satisfacen necesidades humanas: tierra cultivable, agua potable, alimentos, energía, vivienda, infraestructura, maquinaria, conocimiento científico, tecnología y capacidad de trabajo humano.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "El dinero es otra cosa. Es un instrumento social que expresa precios, realiza intercambios y transfiere capacidad de adquisición sobre una parte de esa riqueza."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una sociedad puede multiplicar su masa monetaria sin producir un solo quintal de alimentos adicional. Y puede tener los almacenes llenos y los depósitos repletos mientras una parte importante de su población queda sin acceso porque carece de dinero."
+        },
+        {
+          "type": "paragraph",
+          "text": "Examinemos el caso."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una comunidad pesquera captura diez toneladas de sardinas. Existe producción suficiente para alimentar a miles de personas. Pero si una parte de la población no dispone de dinero, queda excluida del consumo aunque el alimento esté allí, físicamente presente."
+        },
+        {
+          "type": "pullquote",
+          "text": "La conclusión se impone: la escasez económica no equivale a la escasez material. La pregunta decisiva es quién posee el derecho efectivo de acceso a los recursos disponibles."
+        }
+      ]
+    },
+    {
+      "id": "naturaleza-del-dinero",
+      "number": "02",
+      "nav": "Confianza y poder",
+      "kicker": "Naturaleza",
+      "title": "La verdadera naturaleza del dinero: confianza, aceptación y poder institucional",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El dinero ha adoptado formas distintas: conchas y objetos de intercambio aceptados, granos y productos agrícolas, metales preciosos, monedas acuñadas por autoridades políticas, billetes respaldados por metales o por compromisos institucionales, dinero bancario registrado electrónicamente, activos y medios de pago digitales.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "Las características materiales de esas formas son radicalmente distintas. Algunas poseen valor de uso propio; otras, prácticamente ninguno. ¿Qué tienen en común? La aceptación social y la capacidad de cumplir determinadas funciones económicas."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Fondo Monetario Internacional identifica tres funciones principales: medio de intercambio, unidad de cuenta y reserva de valor. Y existe una cuarta dimensión que suele pasarse por alto: el reconocimiento institucional. Una moneda no funciona solo porque la gente crea en ella. Intervienen el Estado, las leyes, los sistemas bancarios, los mecanismos de compensación y liquidación, y la capacidad de exigir obligaciones tributarias en esa unidad."
+        },
+        {
+          "type": "paragraph",
+          "text": "El dinero moderno es, por tanto, varias cosas a la vez: convención social, institución económica, relación jurídica, instrumento de intercambio y forma de poder adquisitivo."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hay que detenerse en la confianza. Imaginemos que mañana desaparece la confianza generalizada en una moneda. Los billetes seguirían existiendo físicamente. Los registros bancarios permanecerían intactos. Pero si los vendedores dejan de aceptarla, su capacidad de adquirir bienes se desploma."
+        },
+        {
+          "type": "paragraph",
+          "text": "El dinero necesita una red de aceptación. Su valor no reside únicamente en el soporte físico ni en una propiedad natural del objeto monetario. Reside también en las relaciones sociales e institucionales que sostienen su aceptación."
+        }
+      ]
+    },
+    {
+      "id": "marx-y-el-dinero",
+      "number": "03",
+      "nav": "Marx y el valor",
+      "kicker": "Crítica",
+      "title": "Marx y el dinero: la transformación del trabajo humano en valor abstracto",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aquí entramos en el análisis de *El Capital*. En el capítulo primero y en el capítulo tercero del volumen I, Karl Marx estudia cómo los productos del trabajo humano adquieren la forma de mercancías y cómo el dinero se convierte en su equivalente general.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "Un agricultor produce maíz. Un pescador captura sardinas. Un trabajador industrial fabrica herramientas. Un ingeniero desarrolla una máquina. Son actividades diferentes, con conocimientos, esfuerzos y resultados diferentes. Cuando sus productos ingresan al mercado, todos pueden expresarse en una unidad monetaria común. El dinero permite comparar e intercambiar entre productos de propiedades físicas completamente distintas."
+        },
+        {
+          "type": "h3",
+          "text": "3.1. Trabajo concreto y trabajo abstracto"
+        },
+        {
+          "type": "paragraph",
+          "text": "Trabajo concreto es la actividad específica que produce un bien o un servicio: cultivar, pescar, construir, investigar, programar, fabricar. Trabajo abstracto es el trabajo humano considerado en su dimensión social común, en cuanto participa en la formación del valor de las mercancías dentro de la producción mercantil."
+        },
+        {
+          "type": "paragraph",
+          "text": "La distinción tiene consecuencia práctica. El mercado no remunera necesariamente la utilidad social de cada actividad. Alguien puede desarrollar una investigación científica de enorme importancia para la humanidad y recibir una remuneración muy inferior a la de quien comercializa un producto de entretenimiento."
+        },
+        {
+          "type": "paragraph",
+          "text": "El precio no es una medida universal de la importancia humana. Tampoco es medida directa del esfuerzo individual: intervienen oferta, demanda, propiedad, productividad, competencia, instituciones y relaciones de poder."
+        },
+        {
+          "type": "h3",
+          "text": "3.2. El fetichismo de la mercancía"
+        },
+        {
+          "type": "paragraph",
+          "text": "Este es uno de los conceptos más demoledores de Marx. El fetichismo de la mercancía consiste en que las relaciones sociales entre productores aparecen como relaciones entre cosas."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pensemos en un teléfono inteligente. Cuando alguien observa su precio, normalmente no ve: los trabajadores que extrajeron los minerales, los procesos industriales, las cadenas internacionales de suministro, el conocimiento científico incorporado, la energía consumida, las relaciones laborales, la propiedad intelectual, la distribución de beneficios. Ve un producto con un precio."
+        },
+        {
+          "type": "paragraph",
+          "text": "La mercancía parece tener un valor propio, independiente de las relaciones humanas que hicieron posible su existencia. Y el mismo fenómeno se extiende al dinero: se termina atribuyendo a una cantidad monetaria una capacidad de producir riqueza que depende, en realidad, de toda una estructura social y productiva."
+        },
+        {
+          "type": "paragraph",
+          "text": "La sociedad contempla el resultado de su propio trabajo como si fuera una fuerza externa que la gobierna. La analogía con la caverna platónica ayuda a comprender el punto. La sombra es el precio. La realidad material comprende el trabajo, los recursos, las relaciones de propiedad y las instituciones que están detrás de él."
+        }
+      ]
+    },
+    {
+      "id": "bancos-crean-dinero",
+      "number": "04",
+      "nav": "Crédito bancario",
+      "kicker": "Mecanismo",
+      "title": "Los bancos comerciales crean dinero",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aquí hay que desmontar una idea muy difundida: la de que los bancos simplemente reciben el dinero de los ahorradores y después lo prestan a otras personas. En las economías monetarias modernas, una parte considerable del dinero se crea mediante el crédito bancario.",
+          "lead": true
+        },
+        {
+          "type": "h3",
+          "text": "4.1. El mecanismo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Supongamos que una empresa solicita un préstamo bancario de 100.000 dólares. El banco aprueba la operación y registra un activo —el derecho a cobrar los 100.000 dólares prestados— y un pasivo —un depósito de 100.000 dólares a favor de la empresa—."
+        },
+        {
+          "type": "paragraph",
+          "text": "La empresa dispone ahora de un saldo bancario utilizable para pagar maquinaria, salarios o materias primas. Ese depósito constituye dinero bancario nuevo. No fue necesario que otro cliente retirara 100.000 dólares de sus ahorros para entregárselos físicamente. El banco creó un depósito al conceder el crédito."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Banco de Inglaterra explica expresamente este mecanismo en su documento *Money Creation in the Modern Economy*."
+        },
+        {
+          "type": "h3",
+          "text": "4.2. Qué ocurre cuando se devuelve el préstamo"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando el prestatario amortiza el principal, el depósito utilizado para el pago y el activo crediticio correspondiente se reducen. En términos simplificados, el dinero bancario creado mediante aquel préstamo se destruye progresivamente al amortizarse. Los intereses, por su parte, constituyen ingresos para el banco y no deben confundirse con la devolución del principal."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Concepto",
+            "Efecto"
+          ],
+          "rows": [
+            [
+              "Concesión del préstamo",
+              "+ $100.000 como depósito acreditado al prestatario"
+            ],
+            [
+              "Nuevo poder adquisitivo",
+              "$100.000 disponibles para la empresa"
+            ],
+            [
+              "Amortización del principal",
+              "− $100.000; reducción del dinero bancario"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Esquema conceptual. No representa todos los movimientos contables, intereses, pagos interbancarios ni requisitos de liquidez."
+        },
+        {
+          "type": "h3",
+          "text": "4.3. ¿Pueden los bancos crear dinero ilimitadamente?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No. La creación monetaria bancaria está condicionada por los requisitos de capital, la regulación prudencial, la disponibilidad de liquidez, la solvencia de los prestatarios, el riesgo de incumplimiento, la rentabilidad esperada, la política monetaria del banco central y la demanda de crédito."
+        },
+        {
+          "type": "paragraph",
+          "text": "Pero el hecho de que exista regulación no elimina la cuestión central: las instituciones que deciden a quién conceder crédito influyen en qué actividades económicas pueden expandirse y cuáles encuentran dificultades para financiarse. Una empresa que obtiene financiamiento compra maquinaria, amplía instalaciones, contrata trabajadores y aumenta su capacidad productiva. Otra, con un proyecto potencialmente útil, queda paralizada por no disponer de garantías suficientes o por no cumplir los criterios de riesgo del banco."
+        },
+        {
+          "type": "paragraph",
+          "text": "La asignación del crédito tiene consecuencias sobre la estructura productiva de una sociedad. Y allí aparece una dimensión concreta del poder financiero."
+        }
+      ]
+    },
+    {
+      "id": "interes",
+      "number": "05",
+      "nav": "Interés y deuda",
+      "kicker": "Acumulación",
+      "title": "El interés: el precio del tiempo y el mecanismo de acumulación financiera",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El interés es la remuneración asociada al préstamo de dinero o a la disponibilidad de capital durante un período determinado. Desde la perspectiva financiera, representa el costo de obtener recursos hoy y devolverlos posteriormente. Desde la economía política, plantea una cuestión adicional: cómo se distribuye la riqueza generada mediante actividades financiadas con deuda.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "Consideremos el caso: una empresa solicita un préstamo de 100.000 dólares al 10% anual, con un año de duración y devolución del principal al vencimiento."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Concepto",
+            "Cantidad"
+          ],
+          "rows": [
+            [
+              "Capital prestado",
+              "$100.000"
+            ],
+            [
+              "Interés anual",
+              "$10.000"
+            ],
+            [
+              "Devolución total",
+              "$110.000"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La empresa debe generar ingresos suficientes para cubrir los 110.000 dólares. Pero esos ingresos no aparecen por la simple existencia del préstamo. Deben surgir de actividades productivas, comerciales o financieras."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto introduce una relación entre tres actores: quien posee o controla el financiamiento; quien utiliza el financiamiento para desarrollar una actividad; y quien trabaja y produce los bienes o servicios que generan ingresos. El análisis marxista del capital permite estudiar cómo se distribuye el excedente generado en este proceso y cómo la propiedad del capital influye en esa distribución."
+        },
+        {
+          "type": "h3",
+          "text": "5.1. El crecimiento compuesto y la acumulación"
+        },
+        {
+          "type": "paragraph",
+          "text": "Si una obligación financiera de 100.000 dólares acumula un 10% anual con capitalización de intereses, sin amortizaciones ni pagos intermedios, la deuda alcanza aproximadamente 259.374 dólares después de diez años."
+        },
+        {
+          "type": "paragraph",
+          "text": "El ejemplo muestra el efecto matemático de la capitalización. No significa que todas las deudas funcionen así, ni que el interés compuesto sea necesariamente abusivo. La cuestión económica aparece cuando los ingresos de una persona, una empresa o un Estado crecen mucho más lentamente que sus obligaciones financieras. En ese escenario, el servicio de la deuda absorbe recursos que podrían destinarse a producción, educación, salud o infraestructura."
+        },
+        {
+          "type": "paragraph",
+          "text": "El crédito puede financiar el desarrollo. También puede convertirse en relación de dependencia cuando las obligaciones financieras superan persistentemente la capacidad de generar ingresos."
+        }
+      ]
+    },
+    {
+      "id": "disciplina-social",
+      "number": "06",
+      "nav": "Disciplina social",
+      "kicker": "Poder",
+      "title": "El dinero como mecanismo de disciplina social",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El dinero no solo permite adquirir bienes. Condiciona el comportamiento de las personas.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "¿Por qué? Porque en una sociedad donde el acceso a los principales medios de subsistencia depende de los ingresos monetarios, la necesidad de obtener dinero condiciona las decisiones individuales. Pensemos en alguien que necesita trabajar para pagar la vivienda, la alimentación, los servicios básicos, la educación de sus hijos, la atención sanitaria y el transporte. Puede tener conocimientos, creatividad y capacidad productiva; pero necesita convertir esas capacidades en ingresos monetarios para acceder a los recursos que requiere."
+        },
+        {
+          "type": "h3",
+          "text": "6.1. La disciplina mediante la necesidad"
+        },
+        {
+          "type": "paragraph",
+          "text": "No hace falta una autoridad que ordene directamente a millones de personas qué deben hacer. La estructura económica establece incentivos y restricciones que condicionan sus decisiones. Alguien acepta jornadas excesivas porque necesita pagar obligaciones. Un pequeño empresario acepta condiciones comerciales desfavorables para conservar el acceso al crédito. Una familia se endeuda para adquirir vivienda porque no dispone de recursos suficientes para comprarla al contado."
+        },
+        {
+          "type": "paragraph",
+          "text": "En todos estos casos, el dinero funciona como mediador de decisiones que afectan directamente la libertad material."
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto no significa que toda relación salarial sea necesariamente una forma de sometimiento, ni que el crédito sea intrínsecamente negativo. Significa que la distribución desigual de recursos y oportunidades puede convertir la dependencia monetaria en mecanismo de disciplina."
+        },
+        {
+          "type": "h3",
+          "text": "6.2. Libertad jurídica y libertad material"
+        },
+        {
+          "type": "paragraph",
+          "text": "Alguien puede ser jurídicamente libre y tener, al mismo tiempo, opciones materiales muy limitadas. Puede tener derecho a estudiar y carecer de recursos para hacerlo. Puede tener derecho a una vivienda digna y no contar con ingresos suficientes para acceder a ella. Puede tener derecho a emprender y no conseguir financiamiento."
+        },
+        {
+          "type": "pullquote",
+          "text": "La libertad formal y la capacidad efectiva de ejercerla son dimensiones diferentes. Esta distinción tiene importancia de primer orden para la economía política y para el diseño de políticas de desarrollo social."
+        }
+      ]
+    },
+    {
+      "id": "inflacion",
+      "number": "07",
+      "nav": "Inflación",
+      "kicker": "Vida material",
+      "title": "La inflación: cuando la abstracción monetaria pierde capacidad adquisitiva",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La inflación permite observar con especial claridad cómo una modificación monetaria repercute sobre la vida material. Supongamos que una persona recibe 1.000 unidades monetarias mensuales. Si los precios de los bienes y servicios aumentan un 20% mientras sus ingresos permanecen constantes, su capacidad adquisitiva disminuye. No necesita perder físicamente el dinero que tiene. Basta con que ese dinero compre menos.",
+          "lead": true
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Concepto",
+            "Antes",
+            "Después"
+          ],
+          "rows": [
+            [
+              "Ingreso mensual",
+              "1.000",
+              "1.000"
+            ],
+            [
+              "Costo de una cesta",
+              "500",
+              "600"
+            ],
+            [
+              "Cestas que puede comprar",
+              "2",
+              "1,67"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La persona conserva nominalmente sus 1.000 unidades, pero pierde capacidad de consumo."
+        },
+        {
+          "type": "h3",
+          "text": "7.1. ¿Quiénes soportan los efectos de la inflación?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No todos los sectores se ven afectados por igual. Los trabajadores con salarios que se ajustan tardíamente pueden perder capacidad adquisitiva. Los pensionados con ingresos fijos pueden experimentar una reducción de su bienestar. Los ahorristas que mantienen activos nominales sin protección pueden perder poder de compra. Los deudores a tasa fija pueden beneficiarse si sus ingresos aumentan mientras el valor real de la deuda disminuye. Los propietarios de determinados activos reales pueden proteger parcialmente su patrimonio, aunque no existe garantía universal."
+        },
+        {
+          "type": "paragraph",
+          "text": "Por eso la inflación no debe analizarse únicamente como un aumento general de precios. Debe estudiarse también desde la distribución de sus costos y beneficios."
+        },
+        {
+          "type": "h3",
+          "text": "7.2. El dinero como representación de la confianza colectiva"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando una moneda pierde estabilidad, las personas buscan mecanismos alternativos para preservar su capacidad adquisitiva: otras monedas, bienes duraderos, activos productivos, intercambios comunitarios."
+        },
+        {
+          "type": "paragraph",
+          "text": "La confianza monetaria no es una cuestión psicológica aislada. Depende de la capacidad productiva de la economía, la credibilidad institucional, la política fiscal y monetaria, la disponibilidad de divisas y las expectativas de los agentes económicos. El dinero necesita instituciones confiables; pero esas instituciones también necesitan una economía capaz de producir bienes y servicios."
+        }
+      ]
+    },
+    {
+      "id": "concentracion-poder",
+      "number": "08",
+      "nav": "Concentración de poder",
+      "kicker": "Crédito",
+      "title": "El dinero y la concentración de poder: ¿quién decide hacia dónde fluye el crédito?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Aquí la reflexión filosófica se convierte en investigación concreta sobre estructuras de poder. No todos los participantes de una economía tienen la misma capacidad de acceder al financiamiento. Las grandes corporaciones disponen de departamentos financieros, garantías, historial crediticio, instrumentos de cobertura y acceso a mercados de capitales. Los pequeños productores, cooperativas y emprendimientos comunitarios enfrentan barreras mucho mayores.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "La consecuencia es que el acceso al dinero influye en la distribución futura de la capacidad productiva."
+        },
+        {
+          "type": "compare",
+          "items": [
+            {
+              "tag": "Modelo A",
+              "title": "Concentración financiera",
+              "tone": "a",
+              "points": [
+                "Financiamiento concentrado en grandes empresas.",
+                "Prioridad a proyectos con garantías y rentabilidad financiera demostrable.",
+                "Mayor capacidad de acumulación patrimonial.",
+                "Riesgo de concentración de mercados y oportunidades."
+              ]
+            },
+            {
+              "tag": "Modelo B",
+              "title": "Financiamiento productivo descentralizado",
+              "tone": "b",
+              "points": [
+                "Crédito para cooperativas y pequeños productores.",
+                "Inversión en agricultura, pesca y manufactura local.",
+                "Desarrollo de capacidades productivas comunitarias.",
+                "Mayor participación de actores económicos locales."
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "No son modelos necesariamente excluyentes. Una economía puede combinar ambos. La cuestión es qué criterios orientan la asignación del crédito y qué mecanismos permiten evaluar sus resultados sociales."
+        },
+        {
+          "type": "paragraph",
+          "text": "Aquí aparece una propuesta de economía política que merece atención: el financiamiento debe analizarse no solamente por su rentabilidad monetaria, sino también por su contribución a la creación de riqueza material y bienestar colectivo."
+        }
+      ]
+    },
+    {
+      "id": "dinero-digital",
+      "number": "09",
+      "nav": "Dinero digital",
+      "kicker": "Control",
+      "title": "El dinero digital: de la abstracción monetaria al control de las transacciones",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "La digitalización modifica la naturaleza operativa del dinero. Durante siglos, las transacciones estuvieron vinculadas a monedas, billetes y registros contables físicos. Hoy una parte importante de las operaciones se realiza mediante registros electrónicos.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "Esto introduce una diferencia significativa: el dinero digital puede dejar rastro informativo sobre las transacciones. Cada operación registrada puede contener información sobre quién paga, quién recibe, cuánto se transfiere, cuándo se realiza, qué institución procesa el pago y qué otros registros pueden relacionarse con esa transacción."
+        },
+        {
+          "type": "paragraph",
+          "text": "No todos los sistemas tienen el mismo nivel de identificación, privacidad o trazabilidad. El efectivo, los depósitos bancarios y las monedas digitales tienen características diferentes."
+        },
+        {
+          "type": "h3",
+          "text": "9.1. La posibilidad de un dinero programable"
+        },
+        {
+          "type": "paragraph",
+          "text": "Algunas arquitecturas digitales permiten incorporar condiciones técnicas a las operaciones monetarias. Se abren posibilidades para pagos automáticos, transferencias condicionadas, gestión de subsidios, control presupuestario, liquidación instantánea y automatización de contratos."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y se abren también interrogantes: ¿podría condicionarse el uso de determinados recursos? ¿Quién tendría autoridad para establecer esas condiciones? ¿Qué garantías tendría un ciudadano ante un bloqueo injustificado? ¿Podría una institución acceder a información detallada sobre los hábitos de consumo de la población?"
+        },
+        {
+          "type": "paragraph",
+          "text": "No son fantasías. Son cuestiones de gobernanza tecnológica y derechos fundamentales. Conviene evitar una confusión: una moneda digital no es automáticamente una moneda programable, ni implica necesariamente vigilancia total. Depende de su arquitectura, sus reglas, sus intermediarios y su marco jurídico."
+        },
+        {
+          "type": "h3",
+          "text": "9.2. El dinero digital de banco central"
+        },
+        {
+          "type": "paragraph",
+          "text": "Una moneda digital de banco central (CBDC) sería una forma digital de dinero emitida por el banco central, diferente de un depósito bancario comercial y de una criptomoneda privada. Su diseño plantea decisiones sobre privacidad, acceso, intermediación financiera, resiliencia y límites de uso."
+        },
+        {
+          "type": "paragraph",
+          "text": "La discusión internacional no se limita a la eficiencia de los pagos. Comprende la protección de los derechos de los usuarios y la distribución de responsabilidades institucionales. Quien controla la infraestructura de pagos posee una capacidad de influencia sobre la circulación económica que exige supervisión democrática."
+        }
+      ]
+    },
+    {
+      "id": "tesis-jiang",
+      "number": "10",
+      "nav": "Tesis de Jiang",
+      "kicker": "Atención",
+      "title": "Una conexión con la tesis de Jiang Xueqing: dinero, atención y energía humana",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Jiang Xueqing interpreta el dinero como un mecanismo de extracción de atención y energía humana. La afirmación puede analizarse desde tres perspectivas complementarias.",
+          "lead": true
+        },
+        {
+          "type": "pillars",
+          "items": [
+            {
+              "num": "01",
+              "title": "Extracción de energía productiva",
+              "text": "Para obtener ingresos, las personas destinan tiempo, capacidades físicas, conocimientos y creatividad a actividades económicas. El dinero representa una parte del resultado económico de esas actividades y permite acceder a la producción de otras personas. Desde la perspectiva marxista, la relación entre capital y trabajo permite estudiar cómo se produce y distribuye el excedente económico."
+            },
+            {
+              "num": "02",
+              "title": "Captura de la atención",
+              "text": "La sociedad de consumo no solo busca vender productos. Compite por captar la atención. La publicidad, las plataformas digitales y los mecanismos de recomendación influyen sobre qué desean las personas, qué consideran necesario, qué consumen, cuánto tiempo dedican al entretenimiento y qué aspiraciones económicas desarrollan. La atención se convierte así en recurso económico."
+            },
+            {
+              "num": "03",
+              "title": "Producción de necesidades y aspiraciones",
+              "text": "Una parte del consumo responde a necesidades materiales reales; otra se vincula con aspiraciones sociales, reconocimiento, estatus e identidad. La publicidad asocia productos con prestigio, belleza, éxito o pertenencia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "El resultado es un circuito: la publicidad y los estímulos culturales capturan atención y forman aspiraciones; esas aspiraciones se traducen en consumo y demanda monetaria; y ese consumo genera ingresos empresariales y acumulación de capital, que retroalimentan el circuito."
+        },
+        {
+          "type": "paragraph",
+          "text": "La economía contemporánea dispone de mecanismos documentables para monetizar tanto el trabajo como la atención humana. No hace falta atribuir a las élites prácticas ocultistas no demostradas."
+        }
+      ]
+    },
+    {
+      "id": "sociedad-menos-dependiente",
+      "number": "11",
+      "nav": "Alternativas",
+      "kicker": "Transformación",
+      "title": "¿Es posible una sociedad menos dependiente del dinero?",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Esta es la pregunta más importante desde una perspectiva de transformación social. No se trata de eliminar el dinero de manera inmediata ni de desconocer su utilidad como instrumento de intercambio y coordinación económica. Se trata de discutir si la organización de la producción y la distribución de los recursos debe depender exclusivamente de la capacidad monetaria individual.",
+          "lead": true
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Instrumento",
+            "Función económica y social"
+          ],
+          "rows": [
+            [
+              "Cooperativas",
+              "Propiedad y gestión colectiva de actividades productivas"
+            ],
+            [
+              "Bancos comunitarios",
+              "Financiamiento de iniciativas locales"
+            ],
+            [
+              "Monedas complementarias",
+              "Facilitar intercambios dentro de comunidades"
+            ],
+            [
+              "Empresas públicas",
+              "Desarrollar actividades estratégicas"
+            ],
+            [
+              "Economía solidaria",
+              "Articular producción y satisfacción de necesidades"
+            ],
+            [
+              "Sistemas de protección social",
+              "Garantizar acceso a servicios esenciales"
+            ],
+            [
+              "Infraestructura abierta",
+              "Democratizar el acceso al conocimiento y la tecnología"
+            ]
+          ]
+        },
+        {
+          "type": "feature",
+          "kicker": "Aplicación concreta",
+          "title": "Comunidades productivas",
+          "text": "Imaginemos una comunidad de pescadores y agricultores. Dispone de sardinas, maíz, yuca, frutas, conocimientos agrarios, capacidad de transformación industrial y trabajo humano. Puede organizarse para producir alimentos, elaborar conservas, desarrollar fertilizantes orgánicos y comercializar sus excedentes."
+        },
+        {
+          "type": "paragraph",
+          "text": "El dinero seguirá siendo necesario para comprar insumos, pagar servicios y realizar intercambios externos. Pero la comunidad habrá desarrollado capacidades productivas propias que reducen su dependencia de intermediarios y de financiamiento externo."
+        },
+        {
+          "type": "paragraph",
+          "text": "La riqueza material de esa comunidad no se mide exclusivamente por el saldo de sus cuentas bancarias. Se mide también por su capacidad para alimentar a sus habitantes, generar conocimientos, producir energía, transformar materias primas y sostener su infraestructura. Una comunidad productivamente soberana tiene mayor capacidad de decisión sobre su propio destino."
+        }
+      ]
+    },
+    {
+      "id": "replica-venezolana",
+      "number": "12",
+      "nav": "La réplica venezolana",
+      "kicker": "Dossier Venezuela",
+      "title": "La réplica venezolana: divisas preferenciales, renta petrolera y acumulación privada",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Lo expuesto no es teoría importada. En Venezuela el mecanismo tiene nombre, fecha de nacimiento y beneficiarios identificables.",
+          "lead": true
+        },
+        {
+          "type": "h3",
+          "text": "12.1. El precedente inmediato: del Tratado de Reciprocidad Comercial de 1939 a la Corporación Venezolana de Fomento de 1946"
+        },
+        {
+          "type": "paragraph",
+          "text": "El 6 de noviembre de 1939, iniciada ya la Segunda Guerra Mundial, Venezuela firma con los Estados Unidos el Tratado de Reciprocidad Comercial. El instrumento amarró las importaciones nacionales a los productos estadounidenses y mantuvo el mercado interno abierto, con tarifas arancelarias bajísimas, a la manufactura de Estados Unidos y de los países beneficiarios de la cláusula de la nación más favorecida."
+        },
+        {
+          "type": "paragraph",
+          "text": "La consecuencia la describe Orlando Araujo en *Venezuela Violenta* (1968): la entonces incipiente industria nacional creció «dentro de un mercado marginal, aprovechando las rendijas que un sistema netamente importador va dejando al esfuerzo de la producción interna». Cuando los industriales nacionalistas de la Asociación Pro Venezuela presionaron en 1950 la revisión del tratado, lograron apenas la exclusión de unos cuantos renglones —calzado, sardinas, algunos textiles, cemento— y quedaron intactos casi doscientos numerales arancelarios."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mientras tanto, el Estado puso el dinero. En 1944 se crea la Junta para el Fomento de la Producción Nacional, con un fondo de sesenta millones de bolívares. Sus integrantes —Eugenio Mendoza, Luis G. Marturet y otros— son los mismos empresarios que fundan la Federación de Cámaras y Asociaciones de Comercio y Producción (Fedecámaras). En 1946 la Corporación Venezolana de Fomento continúa «con mayores ambiciones y recursos el programa de 1944». En 1947 se constituyen empresas mixtas entre la CVF y un grupo norteamericano representado por Nelson Rockefeller."
+        },
+        {
+          "type": "paragraph",
+          "text": "Con recursos de todos los venezolanos se instalaron plantas dependientes de tecnología y materias primas importadas."
+        },
+        {
+          "type": "h3",
+          "text": "12.2. La mecánica: quién recibe las divisas, quién produce"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aquélla es la matriz. El mecanismo posterior es simple de enunciar y difícil de desmontar."
+        },
+        {
+          "type": "paragraph",
+          "text": "El Estado recauda la renta petrolera en divisas. Las divisas se asignan de manera preferencial a un grupo reducido de empresas, con la excusa de «mantener el aparato productivo nacional». Esas empresas importan productos semielaborados o elaborados en maquilas internacionales, los empacan cuando conviene y les colocan el sello «Hecho en Venezuela». Después, mediante su aparato propagandístico, se presentan ante el país como empresarios eficientes y generadores de empleo."
+        },
+        {
+          "type": "data-callout",
+          "title": "Crecimiento sin acumulación propia",
+          "text": "El resultado medible es el que Araujo documentó para la década 1950-1959: la industria manufacturera creció a una variación interanual media del 16%, con un índice que pasó de 64,7 en 1950 a 223 en 1959 (base 1953 = 100, excluida la refinación interna del petróleo), es decir, 3,5 veces en diez años. Y sin embargo su participación en el Producto Territorial Bruto apenas se movió de 9,3% en 1950 a 11,55% en 1959, frente a Argentina (23,4%), Brasil (20,6%), Colombia (20,7%), México (20,42%), Chile (17,45%) y Perú (17,31%). En 1959 el petróleo aportaba el 29%, el comercio 15,36% y los servicios 13,94%, mientras la agricultura caía de 7,97% en 1950 a 6,3% en 1959. Industria y agricultura juntas (17,85%) no alcanzaban a igualar el peso de comercio y servicios (29,30%)."
+        },
+        {
+          "type": "pullquote",
+          "text": "Crecimiento sin acumulación productiva propia. Renta colectiva convertida en fortuna privada. Ese es el balance."
+        },
+        {
+          "type": "h3",
+          "text": "12.3. La lectura desde *El Capital*"
+        },
+        {
+          "type": "paragraph",
+          "text": "En «La llamada acumulación originaria», Marx describe el proceso como disociación entre el productor y los medios de producción: lo que era medio social de vida y de producción se convierte en capital, y los productores directos se convierten en obreros asalariados. La asignación preferencial de divisas reproduce ese divorcio en condiciones periféricas. El pescador, el agricultor y el trabajador industrial no aparecen como propietarios de los medios que el Estado instaló con el dinero de todos. Aparecen como asalariados de quien administra la renta."
+        },
+        {
+          "type": "paragraph",
+          "text": "Y sobre los números correspondientes a la etapa más reciente, las cifras son materia de denuncia pública y así deben leerse. Jorge Giordani y Edmme Betancourt denunciaron la entrega a empresas de maletín de una cantidad superior a los 20 mil millones de dólares solo en el año 2012. Luis Enrique Gavazut y el equipo de Marea Socialista denunciaron una fuga superior a los 259 mil millones de dólares en el período 1998-2013. El ex ministro Rafael Ramírez denunció en agosto de 2014 la extracción de 100 mil barriles diarios de combustible, en su mayoría por vía marítima. Estas cifras exigen auditoría, no fe. Lo que no admite discusión es la dirección del flujo."
+        },
+        {
+          "type": "h3",
+          "text": "12.4. La continuidad: privatizar es volver a entrar por la misma puerta"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cuando hoy se habla de privatizar las plantas instaladas por el Comandante Chávez, se está proponiendo reingresar por la misma puerta de 1946. Los mismos argumentos, los mismos intermediarios, el mismo destino: una inversión social de miles de millones de dólares convertida en activo privado, con créditos blandos de la banca pública o con divisas que el pueblo deberá seguir produciendo."
+        },
+        {
+          "type": "pullquote",
+          "text": "Por eso la discusión sobre el dinero no es abstracta. Quien decide a quién se le asignan las divisas decide, en última instancia, quién produce, quién importa, quién acumula y quién trabaja."
+        }
+      ],
+      "theme": "dark"
+    },
+    {
+      "id": "conclusion",
+      "number": "13",
+      "nav": "Conclusión",
+      "kicker": "Síntesis",
+      "title": "Conclusión: el dinero como instrumento, el poder como problema",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "El recorrido deja conclusiones firmes:",
+          "lead": true
+        },
+        {
+          "type": "list",
+          "items": [
+            "El dinero es una institución social, no una fuente autónoma de riqueza material.",
+            "Su aceptación depende de relaciones sociales, económicas, jurídicas e institucionales.",
+            "El sistema bancario moderno crea una parte importante del dinero mediante la concesión de crédito.",
+            "La distribución del financiamiento influye en la orientación del desarrollo económico.",
+            "El endeudamiento puede generar relaciones de dependencia cuando las obligaciones superan la capacidad de generar ingresos.",
+            "La digitalización amplía las posibilidades de eficiencia, pero introduce desafíos para la privacidad y la soberanía financiera.",
+            "La organización productiva comunitaria puede reducir determinadas formas de dependencia monetaria.",
+            "En Venezuela, la asignación preferencial de la renta en divisas produjo un empresariado de importación, no un aparato productivo soberano."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "La reflexión de Jiang Xueqing adquiere así una dimensión concreta. No hace falta suponer que el dinero es un instrumento oculto para reconocer su enorme capacidad de condicionar la conducta humana. Su poder reside en que la sociedad ha construido instituciones que vinculan el acceso a una parte considerable de los recursos materiales con la posesión de una determinada cantidad de unidades monetarias. Y esa relación puede ser estudiada, cuestionada y transformada."
+        },
+        {
+          "type": "paragraph",
+          "text": "El problema de fondo no consiste en que exista el dinero. Consiste en la organización de las relaciones económicas que determinan quién lo crea, quién accede a él, quién lo controla y quién decide hacia dónde se dirige."
+        },
+        {
+          "type": "paragraph",
+          "text": "Una sociedad verdaderamente desarrollada no debería medir su éxito exclusivamente por la acumulación monetaria, sino por su capacidad de garantizar una vida digna, producir conocimiento, preservar la naturaleza y desarrollar las capacidades de todos sus integrantes."
+        },
+        {
+          "type": "finale",
+          "lines": [
+            "El dinero debe estar al servicio de la humanidad.",
+            "La humanidad no debe convertirse en instrumento del dinero."
+          ]
+        },
+        {
+          "type": "h3",
+          "text": "Propuesta de continuidad investigativa"
+        },
+        {
+          "type": "paragraph",
+          "text": "Queda abierto un tema que conecta directamente el dinero con el poder global: ¿quién crea el dinero, quién controla su circulación y quién se beneficia realmente de ese proceso?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Propongo desarrollar la investigación: «La arquitectura del poder financiero mundial: bancos centrales, banca privada, deuda pública, creación monetaria y concentración de riqueza», con examen —sobre datos y mecanismos financieros verificables— de la Reserva Federal estadounidense y su estructura institucional, el Banco Central Europeo y otros bancos centrales, la banca comercial y la creación de dinero, la deuda pública y los mercados de bonos, el papel del dólar como moneda internacional, los grandes fondos de inversión y su participación en los mercados, y la relación entre poder financiero, soberanía nacional e inteligencia artificial."
+        },
+        {
+          "type": "paragraph",
+          "text": "El capítulo venezolano de esa investigación queda esbozado en la sección 12: la renta petrolera nacional como fuente de acumulación privada transnacionalizada."
+        }
+      ]
+    },
+    {
+      "id": "nota-procedencia",
+      "number": "N",
+      "nav": "Nota de procedencia",
+      "kicker": "Método",
+      "title": "Nota de procedencia, método y autoría",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Este papel de trabajo fue elaborado bajo la dirección intelectual, la orientación metodológica y la línea de investigación del Ing. Avigail Avila. Se desarrolló mediante sistematización asistida con herramientas de inteligencia artificial, a partir de las orientaciones del autor y del análisis del video de Jiang Xueqing disponible en https://youtu.be/koWh9A65994.",
+          "lead": true
+        },
+        {
+          "type": "paragraph",
+          "text": "La tesis de fondo —el dinero como mecanismo de extracción de atención y energía humana— proviene de Jiang Xueqing. El desarrollo de sus dimensiones económicas, la fundamentación en *El Capital*, el tratamiento del fetichismo, la crítica de la creación bancaria de dinero, el capítulo venezolano sobre divisas preferenciales y renta petrolera, y las conclusiones, corresponden al autor."
+        },
+        {
+          "type": "paragraph",
+          "text": "Se declara el uso de asistencia de inteligencia artificial en la redacción, conforme a criterios de transparencia académica. Los datos cuantitativos se conservan tal como constan en las fuentes referidas; su verificación y actualización corresponde a quien suscriba el documento."
+        }
+      ]
+    },
+    {
+      "id": "referencias",
+      "number": "R",
+      "nav": "Referencias",
+      "kicker": "Fuentes",
+      "title": "Referencias",
+      "blocks": [
+        {
+          "type": "reference",
+          "text": "ARAUJO, Orlando (1968). *Venezuela Violenta*. Caracas."
+        },
+        {
+          "type": "reference",
+          "text": "AVILA, Avigail (2016). *Privatizaciones o apropiaciones fraudulentas: un viejo modus operandi para saquear la riqueza de los pueblos e impulsar el desarrollo del capitalismo*. Carúpano, mayo de 2016."
+        },
+        {
+          "type": "reference",
+          "text": "BANCO DE INGLATERRA. *Money Creation in the Modern Economy*."
+        },
+        {
+          "type": "reference",
+          "text": "FONDO MONETARIO INTERNACIONAL. *Money: At the Center of Transactions*."
+        },
+        {
+          "type": "reference",
+          "text": "JIANG Xueqing. *Cábala n.º 7: La caverna de Platón*. Video. https://youtu.be/koWh9A65994 (consultado el 26/12/2026)."
+        },
+        {
+          "type": "reference",
+          "text": "MARX, Karl. *El Capital*, volumen I, capítulos I y III; «La llamada acumulación originaria»."
+        }
+      ]
+    }
+  ],
+  "closing": {
+    "eyebrow": "Cierre",
+    "signature": "Avigail Avila",
+    "motto": [
+      "¡COMUNA O NADA!",
+      "VENCEREMOS"
+    ],
+    "email": "avigailavila@gmail.com",
+    "ringText": "EL DINERO · ABSTRACCIÓN CON CONSECUENCIAS MATERIALES · ",
+    "footer": {
+      "left": "© 2026 Avigail Avila · Barcelona",
+      "center": "Papel de trabajo · Economía política",
+      "right": "Volver arriba ↑"
+    },
+    "note": "Documento de trabajo · Barcelona, 26 de diciembre de 2026"
+  }
+}
