@@ -2,7 +2,7 @@
 title: "EL DINERO: UNA ABSTRACCIÓN CON CONSECUENCIAS MATERIALES"
 subtitle: "Anatomía del poder monetario: de la representación del valor al control del trabajo, los recursos y la sociedad"
 author: "Avigail Avila"
-date: "Barcelona, 26 de diciembre de 2026"
+date: "Carúpano, 26 de diciembre de 2026"
 lang: es
 ---
 
@@ -12,7 +12,7 @@ lang: es
 
 **Por: Avigail Avila**
 
-*Barcelona, 26 de diciembre de 2026*
+*Carúpano, 26 de diciembre de 2026*
 
 ---
 

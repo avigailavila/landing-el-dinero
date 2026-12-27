@@ -278,7 +278,7 @@ def build() -> dict:
         "hero": {
             "eyebrow": "Papel de trabajo · Economía política",
             "serial": "Serie A · N.º 013",
-            "place": "Barcelona · 26.12.2026",
+            "place": "Carúpano · 26.12.2026",
             "titleParts": ["El dinero:", "Una abstracción", "con consecuencias", "materiales"],
             "subtitle": subtitle,
             "byline": f"Por {fm.get('author', 'Avigail Avila')}",
@@ -317,11 +317,11 @@ def build() -> dict:
             "email": "avigailavila@gmail.com",
             "ringText": "EL DINERO · ABSTRACCIÓN CON CONSECUENCIAS MATERIALES · ",
             "footer": {
-                "left": "© 2026 Avigail Avila · Barcelona",
+                "left": "© 2026 Avigail Avila · Carúpano",
                 "center": "Papel de trabajo · Economía política",
                 "right": "Volver arriba ↑",
             },
-            "note": "Documento de trabajo · Barcelona, 26 de diciembre de 2026",
+            "note": "Documento de trabajo · Carúpano, 26 de diciembre de 2026",
         },
     }
     return data

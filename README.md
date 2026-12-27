@@ -1,6 +1,6 @@
 # El dinero: una abstracción con consecuencias materiales
 
-Ensayo de economía política de **Avigail Avila** (Barcelona, 26 de diciembre de 2026), publicado como landing page editorial.
+Ensayo de economía política de **Avigail Avila** (Carúpano, 26 de diciembre de 2026), publicado como landing page editorial.
 
 **Sitio:** https://avigailavila.github.io/landing-el-dinero/
 

@@ -140,17 +140,26 @@
           '<p class="hero__serial">' + escapeHtml(hero.serial) + '</p>' +
         '</div>' +
         '<div class="hero__main" data-reveal style="--i:1">' +
-          '<h1 class="hero__title" id="hero-title">' + lines + '</h1>' +
-          '<div class="hero__lede">' +
-            '<div>' +
-              '<p class="hero__subtitle">' + escapeHtml(hero.subtitle) + '</p>' +
-              '<p class="hero__byline">' + escapeHtml(hero.byline) + ' · ' + escapeHtml(hero.place) + '</p>' +
-            '</div>' +
-            '<div class="hero__cta">' +
-              '<a class="btn btn--gold" href="' + safeHref(primary.href) + '">' + escapeHtml(primary.label) + '</a>' +
-              '<a class="btn btn--ghost" href="' + safeHref(secondary.href) + '">' + escapeHtml(secondary.label) + '</a>' +
+          '<div class="hero__copy">' +
+            '<h1 class="hero__title" id="hero-title">' + lines + '</h1>' +
+            '<div class="hero__lede">' +
+              '<div>' +
+                '<p class="hero__subtitle">' + escapeHtml(hero.subtitle) + '</p>' +
+                '<p class="hero__byline">' + escapeHtml(hero.byline) + ' · ' + escapeHtml(hero.place) + '</p>' +
+              '</div>' +
+              '<div class="hero__cta">' +
+                '<a class="btn btn--gold" href="' + safeHref(primary.href) + '">' + escapeHtml(primary.label) + '</a>' +
+                '<a class="btn btn--ghost" href="' + safeHref(secondary.href) + '">' + escapeHtml(secondary.label) + '</a>' +
+              '</div>' +
             '</div>' +
           '</div>' +
+          '<figure class="hero__cover">' +
+            '<img class="hero__cover-img" src="assets/img/portada-el-dinero-1152.webp"' +
+              ' srcset="assets/img/portada-el-dinero-768.webp 768w, assets/img/portada-el-dinero-1152.webp 1152w, assets/img/portada-el-dinero-1536.webp 1536w"' +
+              ' sizes="(min-width: 901px) 700px, 92vw" width="1536" height="1024" fetchpriority="high" decoding="async"' +
+              ' alt="Ilustración de portada: una figura que rompe sus cadenas avanza desde una caverna hacia un paisaje de campo y fábricas; a la izquierda, personas encadenadas observan un billete de dólar y, a la derecha, manos con teléfonos móviles arrastran cadenas.">' +
+            '<figcaption class="hero__cover-cap"><span>Portada ilustrada</span> · Serie A · N.º 013</figcaption>' +
+          '</figure>' +
         '</div>' +
         '<ul class="hero__stats" aria-label="Cifras clave del ensayo">' + stats + '</ul>' +
       '</div>';
